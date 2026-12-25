@@ -4,9 +4,10 @@ import { init_db } from "./db";
 import { employeeRouter } from "./modules/employee/employee.route";
 import { projectRouter } from "./modules/project/project.route";
 import { empProjectRouter } from "./modules/employee_projects/employee_projects.route";
+import config from "./config";
 
 const app:Application=express();
-const port=5000;
+const port=config.port;
 
 app.use(express.json())
 

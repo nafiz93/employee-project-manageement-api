@@ -1,0 +1,17 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+
+# Log files
+*.log
+
+# TypeScript build cache
+*.tsbuildinfo
